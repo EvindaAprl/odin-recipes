@@ -16,9 +16,11 @@ This is my first project from the **Foundations Course** at [The Odin Project](h
 
 ## 📖 Recipes Included
 
-- [Recipe 1, e.g., Lasagna]
-- [Recipe 2, e.g., Pancakes]
-- [Recipe 3, e.g., Chocolate Chip Cookies]
+- [Simple Lasagna]
+- [Flat Iron Steak]
+- [Super Hero Sandwich]
+- [Greek Pasta Salad]
+- [Crispy Fried Chicken]
 
 ---
 
